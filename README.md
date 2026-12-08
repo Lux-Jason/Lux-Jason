@@ -41,10 +41,6 @@ Resource Management System
 Pokémon dataset analysis  
 `Python` `Pandas` `GNN` `Data Visualization`
 
-#### [DPW_COVID_19](https://github.com/Lux-Jason/DPW_COVID_19)
-COVID-19 data analysis project  
-`Python` `Data Analysis` `Visualization`
-
 ## Stats
 
 <div align="center">
